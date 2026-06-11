@@ -1,0 +1,26 @@
+{
+	"name": "learning-git-subrepo-base",
+	"version": "1.0.0",
+	"description": "",
+	"main": "app/index.js",
+	"scripts": {
+		"dev": "nodemon ./app/index.js",
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/tweenn/learning-git-subrepo-base.git"
+	},
+	"keywords": [
+		"subrepo"
+	],
+	"author": "Felipe Zuntini <felipezuntini@hotmail.com>",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/tweenn/learning-git-subrepo-base/issues"
+	},
+	"homepage": "https://github.com/tweenn/learning-git-subrepo-base#readme",
+	"devDependencies": {
+		"nodemon": "^3.1.14"
+	}
+}
